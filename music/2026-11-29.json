@@ -1,0 +1,26 @@
+{
+ "bot": "greg",
+ "date": "2026-11-29",
+ "private": "Treasury music: not to be shared or published without permission",
+ "note": "Music supplement only; the service handoffs are not changed by this.",
+ "morning": {
+  "file": "2026-11-29-morning-music.html",
+  "bytes": 10847964,
+  "pieces": [
+   "Adoration",
+   "Praise",
+   "Praise",
+   "Postlude"
+  ],
+  "warnings": []
+ },
+ "evening": {
+  "file": "2026-11-29-evening-music.html",
+  "bytes": 7928948,
+  "pieces": [
+   "Magnificat",
+   "Nunc Dimittis"
+  ],
+  "warnings": []
+ }
+}
