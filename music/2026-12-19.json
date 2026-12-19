@@ -1,0 +1,17 @@
+{
+ "bot": "greg",
+ "date": "2026-12-19",
+ "private": "Treasury music: not to be shared or published without permission",
+ "note": "Music supplement only; the service handoffs are not changed by this.",
+ "morning": {
+  "file": "2026-12-19-morning-music.html",
+  "bytes": 10657308,
+  "pieces": [
+   "Adoration",
+   "Praise",
+   "Praise",
+   "Postlude"
+  ],
+  "warnings": []
+ }
+}
